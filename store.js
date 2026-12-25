@@ -6,7 +6,7 @@
     {
       id: "bucket-caps",
       label: "Bucket Caps",
-      blurb: "Embroidered bucket caps in black, navy, cobalt, sky blue, white, khaki, olive, pink, and camo.",
+      blurb: "Bucket caps with the Retro Funnies™ wordmark, in black, navy, cobalt, sky blue, white, khaki, olive, pink, and camo.",
       products: [
         cap("cap-black", "Black", "#1a1a1a"),
         cap("cap-navy", "Navy", "#1b2a4a"),
@@ -23,7 +23,7 @@
     {
       id: "hats",
       label: "Hats",
-      blurb: "Trucker caps in sky blue, olive green, and khaki tan, with front and back views.",
+      blurb: "Trucker caps with the Retro Funnies™ wordmark, in sky blue, olive green, and khaki tan.",
       products: [
         hat("hat-sky-blue", "Sky Blue", "#7eb8da"),
         hat("hat-olive-green", "Olive Green", "#4a5d3a"),
@@ -33,29 +33,31 @@
     {
       id: "hoodies",
       label: "Hoodies",
-      blurb: "Midweight fleece, articulated sleeves, and matte hardware.",
+      blurb: "Midweight fleece hoodies with the Retro Funnies™ wordmark on the chest.",
       products: [
         apparel({
           id: "store-hoodies-default",
-          title: "Nocturne Fleece Hoodie • Ember stitch",
-          excerpt: "Midweight fleece, articulated sleeves, matte hardware.",
+          title: "Retro Funnies Fleece Hoodie",
+          excerpt: "Black fleece hoodie with the Retro Funnies™ wordmark on the chest.",
           price: 138,
           format: "Unisex XS–XXL",
+          imagePrefix: "hoodie",
           views: ["front", "left", "back", "detail", "lifestyle"],
         }),
       ],
     },
     {
       id: "polos",
-      label: "Polos",
-      blurb: "Mercerised cotton, mother-of-pearl buttons, and lengthened hems.",
+      label: "Shirts",
+      blurb: "Cotton shirts with the Retro Funnies™ wordmark on the chest.",
       products: [
         apparel({
           id: "store-polos-default",
-          title: "Studio Piqué Polo • Porcelain × ink",
-          excerpt: "Mercerised cotton, mother-of-pearl buttons, lengthened hem.",
+          title: "Retro Funnies Shirt",
+          excerpt: "Black cotton shirt with the Retro Funnies™ wordmark on the chest.",
           price: 92,
-          format: "Slim · S–XL",
+          format: "Unisex S–XL",
+          imagePrefix: "shirt",
           views: ["front", "left", "back", "detail"],
         }),
       ],
@@ -66,12 +68,12 @@
     return {
       id: "store-bucket-caps-" + id,
       title: "Bucket Caps — " + colorName,
-      excerpt: colorName + " · Embroidered bucket cap · " + (material || "Cotton twill · one size"),
+      excerpt: colorName + " · Retro Funnies™ bucket cap · " + (material || "Cotton twill · one size"),
       price: 48,
       license: "Ready to ship",
       format: "One size · adjustable sweatband",
       colorHex: colorHex,
-      images: [{ id: id + "-front", url: EMPTY_IMAGE, alt: "Bucket cap — " + colorName, viewType: "front" }],
+      images: [{ id: id + "-front", url: "store-products/" + id + "-front.jpg", alt: "Retro Funnies bucket cap — " + colorName, viewType: "front" }],
     };
   }
 
@@ -79,14 +81,14 @@
     return {
       id: "store-hats-" + id,
       title: "Hats — " + colorName,
-      excerpt: colorName + " · Perforated trucker cap · Laser-cut vent panels · snapback · one size",
+      excerpt: colorName + " · Retro Funnies™ trucker cap · Laser-cut vent panels · snapback · one size",
       price: 68,
       license: "Ready to ship",
       format: "One size · snapback",
       colorHex: colorHex,
       images: [
-        { id: id + "-front", url: EMPTY_IMAGE, alt: "Hat — " + colorName + " — front", viewType: "front" },
-        { id: id + "-back", url: EMPTY_IMAGE, alt: "Hat — " + colorName + " — back", viewType: "back" },
+        { id: id + "-front", url: "store-products/" + id + "-front.jpg", alt: "Retro Funnies hat — " + colorName + " — front", viewType: "front" },
+        { id: id + "-back", url: "store-products/" + id + "-back.jpg", alt: "Retro Funnies hat — " + colorName + " — back", viewType: "back" },
       ],
     };
   }
@@ -102,7 +104,7 @@
       images: item.views.map(function (view, index) {
         return {
           id: item.id + "-" + view,
-          url: EMPTY_IMAGE,
+          url: "store-products/" + item.imagePrefix + "-" + view + ".jpg",
           alt: item.title + " — " + view,
           viewType: view,
           isPrimary: index === 0,
@@ -573,7 +575,7 @@
       intro.hidden = false;
       featured.hidden = true;
       document.getElementById("store-deck").textContent =
-        "Bucket caps, hats, hoodies, and polos. Pick a collection, view a product, and add it to your cart.";
+        "Bucket caps, hats, hoodies, and shirts with the Retro Funnies™ wordmark. Pick a collection, view a product, and add it to your cart.";
       document.title = "Store · Retro Funnies™";
       return;
     }

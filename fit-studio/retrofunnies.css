@@ -1,0 +1,176 @@
+:root {
+  --paper: #f3e6c8;
+  --paper-deep: #e7d4ad;
+  --paper-card: #f7ecd4;
+  --ink: #1a140f;
+  --rule: #2b2118;
+}
+
+html,
+body {
+  background:
+    radial-gradient(ellipse at 18% 0%, rgba(255, 250, 235, 0.7), transparent 46%),
+    radial-gradient(ellipse at 90% 100%, rgba(186, 150, 96, 0.18), transparent 42%),
+    var(--paper) !important;
+  color: var(--ink);
+  font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+}
+
+.fit-koetivo {
+  --ks-bg: #f3e6c8;
+  --ks-panel: #f7ecd4;
+  --ks-control: #e7d4ad;
+  --ks-lime: #1a140f;
+  --ks-ivory: #1a140f;
+  --ks-sage: #2b2118;
+  --ks-ink: #f3e6c8;
+  --ks-dot: #2b2118;
+  --ks-line: rgb(43 33 24 / 0.22);
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+  font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif !important;
+}
+
+.fit-koetivo h1,
+.fit-koetivo h2,
+.fit-koetivo h3,
+body h1,
+body h2,
+body h3 {
+  font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif !important;
+}
+
+body [class*="bg-[#122d31]"],
+body [class*="bg-[#102d31]"],
+body [class*="bg-[#101218]"],
+body [class*="bg-[#05060a]"],
+body [class*="bg-[#0b0d12]"],
+body [class*="bg-[#0c0e14]"],
+body [class*="bg-[#12141a]"],
+body [class*="bg-[#12141c]"],
+.fit-koetivo .bg-\[\#05060a\],
+.fit-koetivo.bg-\[\#05060a\] {
+  background-color: var(--paper) !important;
+  color: var(--ink) !important;
+}
+
+body [class*="bg-[#101218]"] {
+  background-color: var(--paper-card) !important;
+  border-color: var(--rule) !important;
+}
+
+body [class*="bg-[#d5f36a]"],
+body [class*="bg-[#d6f66b]"],
+.fit-koetivo .bg-\[var\(--ks-lime\)\],
+.fit-koetivo [class*="bg-[var(--ks-lime)]"] {
+  background-color: var(--ink) !important;
+  color: var(--paper) !important;
+}
+
+body [class*="bg-[#d5f36a]"] *,
+body [class*="bg-[#d6f66b]"] *,
+.fit-koetivo .bg-\[var\(--ks-lime\)\] *,
+.fit-koetivo [class*="bg-[var(--ks-lime)]"] * {
+  color: var(--paper) !important;
+}
+
+body [class*="text-[#d5f36a]"],
+body [class*="text-[#d6f66b]"],
+body [class*="text-[#86a72b]"] {
+  color: var(--rule) !important;
+}
+
+body [class*="text-[#132d32]"],
+body [class*="text-[#183037]"],
+body [class*="text-[#122d31]"],
+body [class*="text-[#526e65]"],
+body [class*="text-[#f0c36a]"],
+body [class*="text-[#bdd3d0]"],
+body [class*="text-[#b7cfcc]"],
+body [class*="text-[#d5ded8]"],
+body [class*="text-[#728a83]"],
+body [class*="text-[#bfe4b1]"] {
+  color: var(--ink) !important;
+}
+
+body [class*="bg-[#132d32]"],
+body [class*="bg-[#183037]"] {
+  background-color: var(--ink) !important;
+  color: var(--paper) !important;
+}
+
+.fit-koetivo,
+.fit-koetivo section,
+.ks-stage {
+  color: var(--ink) !important;
+}
+
+body [class*="bg-[#d5f36a]"],
+body [class*="bg-[#d6f66b]"],
+body [class*="bg-[#132d32]"],
+body [class*="bg-[#183037]"] {
+  color: var(--paper) !important;
+}
+
+body [class*="bg-[#d5f36a]"] *,
+body [class*="bg-[#d6f66b]"] *,
+body [class*="bg-[#132d32]"] *,
+body [class*="bg-[#183037]"] * {
+  color: var(--paper) !important;
+}
+
+body [class*="bg-white"],
+body [class*="bg-[#f7f6f1]"],
+body [class*="bg-[#f4f5ed]"],
+body [class*="bg-[#f5f7f1]"],
+body [class*="bg-[#f9fbf6]"],
+body [class*="bg-[#e7eeea]"],
+body [class*="bg-[#edf4eb]"] {
+  background-color: var(--paper-card) !important;
+}
+
+body [class*="border-[#dce7dc]"],
+body [class*="border-white"],
+body [class*="border-[#f0c36a]"] {
+  border-color: rgb(43 33 24 / 0.28) !important;
+}
+
+body [class*="text-white"] {
+  color: var(--ink) !important;
+}
+
+body header,
+body nav {
+  background-color: var(--paper-card);
+  color: var(--ink);
+}
+
+.fit-koetivo a,
+.fit-koetivo button,
+.fit-koetivo input,
+.fit-koetivo textarea,
+.fit-koetivo select,
+.fit-koetivo label,
+.fit-koetivo p,
+.fit-koetivo span,
+.fit-koetivo li {
+  color: inherit;
+}
+
+input[type="range"] {
+  accent-color: var(--ink) !important;
+}
+
+.rf-studio-bar {
+  background: var(--paper) !important;
+}
+
+body a[class*="bg-[#132d32]"],
+body button[class*="bg-[#132d32]"],
+body a[class*="bg-[#d5f36a]"],
+body button[class*="bg-[#d5f36a]"],
+body button[class*="bg-[#3d7eff]"],
+body a[class*="bg-[#3d7eff]"] {
+  background-color: var(--ink) !important;
+  color: var(--paper) !important;
+}
