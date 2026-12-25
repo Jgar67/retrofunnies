@@ -59,6 +59,72 @@ h1 {
   font-size: 1.02rem;
 }
 
+.site-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.7rem 1.1rem;
+  margin: 1rem 0 0;
+}
+
+.site-nav a,
+.colophon a,
+.about a {
+  color: var(--ink);
+  text-underline-offset: 0.18em;
+}
+
+.site-nav a {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.82rem;
+}
+
+.site-nav a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-nav a:focus-visible,
+.colophon a:focus-visible,
+.about a:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.about {
+  max-width: 40rem;
+  margin: 1.5rem auto 0;
+}
+
+.about section + section {
+  margin-top: 1.35rem;
+}
+
+.about h2 {
+  margin: 0 0 0.45rem;
+  font-size: 1.28rem;
+  letter-spacing: 0.04em;
+}
+
+.about p {
+  margin: 0;
+  font-size: 1.04rem;
+}
+
+.about code {
+  font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+  font-size: 0.96em;
+}
+
+.about-back {
+  margin: 1.6rem 0 0;
+  text-align: center;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.86rem;
+}
+
 .gallery {
   display: grid;
   grid-template-columns: 1fr;
@@ -195,6 +261,10 @@ h1 {
 
 .colophon p {
   margin: 0;
+}
+
+.colophon p + p {
+  margin-top: 0.45rem;
 }
 
 .lightbox[hidden] {
