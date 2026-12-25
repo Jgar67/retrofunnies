@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Store · Retro Funnies™</title>
+  <meta name="description" content="Shop Retro Funnies™ apparel. Browse collections, view a product, add it to your cart, and try the demo checkout.">
+  <meta property="og:title" content="Store · Retro Funnies™">
+  <meta property="og:image" content="/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="store.css">
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <p class="kicker">Apparel collections</p>
+      <h1>Retro Funnies<sup class="tm">™</sup></h1>
+      <p class="deck" id="store-deck">Bucket caps, hats, hoodies, and polos. Pick a collection, view a product, and add it to your cart.</p>
+      <nav class="site-nav" aria-label="Site">
+        <a href="index.html">Gallery</a>
+        <a href="store.html" aria-current="page">Store</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+
+    <main id="store-main">
+      <section id="store-intro" class="store-intro" aria-labelledby="store-collections-heading">
+        <div class="store-section-head">
+          <h2 id="store-collections-heading">Collections</h2>
+          <p>Choose a collection to browse featured pieces.</p>
+        </div>
+        <ul class="store-collections" id="store-collections"></ul>
+      </section>
+
+      <section id="store-featured" class="store-featured" hidden aria-labelledby="store-featured-heading">
+        <div class="store-featured-toolbar">
+          <a class="store-back" href="store.html">← All collections</a>
+          <div class="store-section-head">
+            <p class="store-eyebrow">Featured items</p>
+            <h2 id="store-featured-heading"></h2>
+          </div>
+        </div>
+        <div class="store-grid" id="store-grid"></div>
+        <p class="store-empty" id="store-empty" hidden>No featured items in this collection yet. Check back soon.</p>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <p>Retro Funnies<sup class="tm">™</sup></p>
+      <p><a href="index.html">Gallery</a> · <a href="about.html">About</a></p>
+    </footer>
+  </div>
+
+  <div id="store-cart-root"></div>
+  <script src="store.js"></script>
+</body>
+</html>
