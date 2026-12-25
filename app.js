@@ -24,9 +24,47 @@
     }
   }
 
-  document.querySelectorAll(".card").forEach(function (button) {
+  function setAnswerVisible(card, visible) {
+    const face = card.querySelector(".card-face");
+    const answer = card.querySelector(".card-answer");
+    const name = card.querySelector(".answer-name");
+    const toggle = card.querySelector(".answer-toggle");
+
+    if (visible) {
+      name.textContent = card.dataset.answer;
+      answer.hidden = false;
+      face.classList.add("is-revealed");
+      toggle.setAttribute("aria-expanded", "true");
+    } else {
+      name.textContent = "";
+      answer.hidden = true;
+      face.classList.remove("is-revealed");
+      toggle.setAttribute("aria-expanded", "false");
+    }
+  }
+
+  document.querySelectorAll(".card-photo").forEach(function (button) {
     button.addEventListener("click", function () {
       openCard(button);
+    });
+  });
+
+  document.querySelectorAll(".card").forEach(function (card) {
+    const toggle = card.querySelector(".answer-toggle");
+    const hide = card.querySelector(".hide-answer");
+
+    toggle.addEventListener("click", function (event) {
+      event.preventDefault();
+      event.stopPropagation();
+      const revealed = toggle.getAttribute("aria-expanded") === "true";
+      setAnswerVisible(card, !revealed);
+    });
+
+    hide.addEventListener("click", function (event) {
+      event.preventDefault();
+      event.stopPropagation();
+      setAnswerVisible(card, false);
+      toggle.focus();
     });
   });
 

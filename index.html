@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Retro Funnies</title>
-  <meta name="description" content="Five vintage Retro Funnies riddle cards. Open a card to see the whole scene.">
+  <meta name="description" content="Vintage Retro Funnies riddle cards. Open a photo to see the whole scene. Press Answer to reveal the invention.">
   <meta property="og:title" content="Retro Funnies">
   <meta property="og:image" content="/og.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -18,35 +18,310 @@
     <header class="masthead">
       <p class="kicker">A vintage riddle gallery</p>
       <h1>Retro Funnies</h1>
-      <p class="deck">Five historical scenes. Each card already prints its caption and the question. Click a card to see the whole artwork larger.</p>
+      <p class="deck">Historical scenes. Each card already prints its caption and the question. Click a photo to see the whole artwork larger. Press Answer to reveal the invention.</p>
     </header>
 
     <main>
       <ul class="gallery">
         <li>
-          <button class="card" type="button" data-src="cards/01_music_streaming.png" data-alt="Retro Funnies card: a family gathered around a gramophone">
-            <img src="cards/01_music_streaming.png" alt="Retro Funnies card showing a family around a gramophone, with the printed caption and WHAT IS IT?" width="896" height="1200">
-          </button>
+          <article class="card" data-answer="music streaming">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/01_music_streaming.png" data-alt="Retro Funnies card: a family gathered around a gramophone">
+                <img src="cards/01_music_streaming.png" alt="Retro Funnies card showing a family around a gramophone, with the printed caption and WHAT IS IT?" width="896" height="1200">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
         </li>
         <li>
-          <button class="card" type="button" data-src="cards/02_drivethru.png" data-alt="Retro Funnies card: a cook at a stove while cars wait outside">
-            <img src="cards/02_drivethru.png" alt="Retro Funnies card showing a cook and cars at the window, with the printed caption and WHAT IS IT?" width="896" height="1200">
-          </button>
+          <article class="card" data-answer="drive-thru">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/02_drivethru.png" data-alt="Retro Funnies card: a cook at a stove while cars wait outside">
+                <img src="cards/02_drivethru.png" alt="Retro Funnies card showing a cook and cars at the window, with the printed caption and WHAT IS IT?" width="896" height="1200">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
         </li>
         <li>
-          <button class="card" type="button" data-src="cards/03_gps.png" data-alt="Retro Funnies card: a man studying a road map at the kitchen table">
-            <img src="cards/03_gps.png" alt="Retro Funnies card showing a man with a road map, with the printed caption and WHAT IS IT?" width="896" height="1200">
-          </button>
+          <article class="card" data-answer="GPS">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/03_gps.png" data-alt="Retro Funnies card: a man studying a road map at the kitchen table">
+                <img src="cards/03_gps.png" alt="Retro Funnies card showing a man with a road map, with the printed caption and WHAT IS IT?" width="896" height="1200">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
         </li>
         <li>
-          <button class="card" type="button" data-src="cards/04_doorbell_cam.png" data-alt="Retro Funnies card: a man looking through a door at a visitor">
-            <img src="cards/04_doorbell_cam.png" alt="Retro Funnies card showing a man at a front door, with the printed caption and WHAT IS IT?" width="896" height="1200">
-          </button>
+          <article class="card" data-answer="video doorbell">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/04_doorbell_cam.png" data-alt="Retro Funnies card: a man looking through a door at a visitor">
+                <img src="cards/04_doorbell_cam.png" alt="Retro Funnies card showing a man at a front door, with the printed caption and WHAT IS IT?" width="896" height="1200">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
         </li>
         <li>
-          <button class="card" type="button" data-src="cards/05_tap_to_pay.png" data-alt="Retro Funnies card: two men counting coins at a diner table">
-            <img src="cards/05_tap_to_pay.png" alt="Retro Funnies card showing two men counting coins, with the printed caption and WHAT IS IT?" width="896" height="1200">
-          </button>
+          <article class="card" data-answer="tap to pay">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/05_tap_to_pay.png" data-alt="Retro Funnies card: two men counting coins at a diner table">
+                <img src="cards/05_tap_to_pay.png" alt="Retro Funnies card showing two men counting coins, with the printed caption and WHAT IS IT?" width="896" height="1200">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
+        </li>
+        <li>
+          <article class="card" data-answer="robot vacuum">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/06_robot_vacuum.png" data-alt="Retro Funnies card: a maid watching a small sweeper on the rug">
+                <img src="cards/06_robot_vacuum.png" alt="Retro Funnies card showing a maid and a little sweeper, with the printed caption and WHAT IS IT?" width="896" height="1200">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
+        </li>
+        <li>
+          <article class="card" data-answer="wireless earbuds">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/07_wireless_earbuds.jpg" data-alt="Retro Funnies card: a man walking down the street with no wires in sight">
+                <img src="cards/07_wireless_earbuds.jpg" alt="Retro Funnies card showing a man on a busy street, with the printed caption and WHAT IS IT?" width="764" height="1024">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
+        </li>
+        <li>
+          <article class="card" data-answer="cloud storage">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/08_cloud_storage.jpg" data-alt="Retro Funnies card: a clerk on a ladder among overflowing file cabinets">
+                <img src="cards/08_cloud_storage.jpg" alt="Retro Funnies card showing a clerk among filing cabinets, with the printed caption and WHAT IS IT?" width="764" height="1024">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
+        </li>
+        <li>
+          <article class="card" data-answer="smart thermostat">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/09_smart_thermostat.png" data-alt="Retro Funnies card: a shivering man in a robe beside a radiator">
+                <img src="cards/09_smart_thermostat.png" alt="Retro Funnies card showing a shivering man by a radiator, with the printed caption and WHAT IS IT?" width="896" height="1200">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
+        </li>
+        <li>
+          <article class="card" data-answer="dating app">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/10_dating_app.jpg" data-alt="Retro Funnies card: a matchmaker sorting portrait cards on a park bench">
+                <img src="cards/10_dating_app.jpg" alt="Retro Funnies card showing a matchmaker with stacks of portraits, with the printed caption and WHAT IS IT?" width="764" height="1024">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
+        </li>
+        <li>
+          <article class="card" data-answer="smart speaker">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/11_smart_speaker.png" data-alt="Retro Funnies card: a woman talking to a canister on the kitchen table">
+                <img src="cards/11_smart_speaker.png" alt="Retro Funnies card showing a woman speaking to a kitchen canister, with the printed caption and WHAT IS IT?" width="896" height="1200">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
+        </li>
+        <li>
+          <article class="card" data-answer="e-reader">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/12_ereader.png" data-alt="Retro Funnies card: a man struggling up the stairs with a tall stack of books">
+                <img src="cards/12_ereader.png" alt="Retro Funnies card showing a man carrying a tower of books, with the printed caption and WHAT IS IT?" width="896" height="1200">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
+        </li>
+        <li>
+          <article class="card" data-answer="dash cam">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/13_dash_cam.jpg" data-alt="Retro Funnies card: a driver mounting a camera on the windshield of an old car">
+                <img src="cards/13_dash_cam.jpg" alt="Retro Funnies card showing a driver setting a camera on the windshield, with the printed caption and WHAT IS IT?" width="764" height="1024">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
+        </li>
+        <li>
+          <article class="card" data-answer="smart refrigerator">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/14_smart_fridge.png" data-alt="Retro Funnies card: a woman writing a grocery list on the icebox door">
+                <img src="cards/14_smart_fridge.png" alt="Retro Funnies card showing a woman at an icebox with a list, with the printed caption and WHAT IS IT?" width="896" height="1200">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
+        </li>
+        <li>
+          <article class="card" data-answer="item tracker">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/15_item_tracker.png" data-alt="Retro Funnies card: a man searching the sofa for a lost keyring">
+                <img src="cards/15_item_tracker.png" alt="Retro Funnies card showing a man hunting through sofa cushions, with the printed caption and WHAT IS IT?" width="896" height="1200">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
+        </li>
+        <li>
+          <article class="card" data-answer="streaming">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/16_streaming.jpg" data-alt="Retro Funnies card: a family gathered around a cabinet television">
+                <img src="cards/16_streaming.jpg" alt="Retro Funnies card showing a family at a cabinet television, with the printed caption and WHAT IS IT?" width="764" height="1024">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
+        </li>
+        <li>
+          <article class="card" data-answer="automatic bill pay">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/17_autopay.jpg" data-alt="Retro Funnies card: a man writing checks among unpaid bills">
+                <img src="cards/17_autopay.jpg" alt="Retro Funnies card showing a man at a desk of bills and envelopes, with the printed caption and WHAT IS IT?" width="764" height="1024">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
+        </li>
+        <li>
+          <article class="card" data-answer="air fryer">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/18_air_fryer.png" data-alt="Retro Funnies card: a cook watching a brass wind-cooker oven on the counter">
+                <img src="cards/18_air_fryer.png" alt="Retro Funnies card showing a cook beside a brass wind-cooker, with the printed caption and WHAT IS IT?" width="896" height="1200">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
+        </li>
+        <li>
+          <article class="card" data-answer="fingerprint lock">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/19_fingerprint_lock.jpg" data-alt="Retro Funnies card: a bank clerk pressing a thumb to a vault lock">
+                <img src="cards/19_fingerprint_lock.jpg" alt="Retro Funnies card showing a clerk at a bank vault lock, with the printed caption and WHAT IS IT?" width="764" height="1024">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
+        </li>
+        <li>
+          <article class="card" data-answer="rideshare">
+            <div class="card-face">
+              <button class="card-photo" type="button" data-src="cards/20_rideshare.png" data-alt="Retro Funnies card: a man hailing a motorcar with a telegraph bell">
+                <img src="cards/20_rideshare.png" alt="Retro Funnies card showing a man waving down a motorcar, with the printed caption and WHAT IS IT?" width="896" height="1200">
+              </button>
+              <div class="card-answer" hidden>
+                <p class="answer-kicker">The invention</p>
+                <p class="answer-name"></p>
+                <button class="hide-answer" type="button">Hide answer</button>
+              </div>
+            </div>
+            <button class="answer-toggle" type="button" aria-expanded="false">Answer</button>
+          </article>
         </li>
       </ul>
     </main>
