@@ -101,8 +101,29 @@ h1 {
 }
 
 .about {
-  max-width: 40rem;
+  max-width: 68rem;
   margin: 1.5rem auto 0;
+}
+
+.about section,
+.about-back {
+  max-width: 40rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about-art {
+  margin: 0 0 1.5rem;
+  padding: 0.55rem;
+  border: 1.5px solid var(--rule);
+  background: #f7ecd4;
+  box-shadow: 0 8px 18px var(--shadow);
+}
+
+.about-art img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .about section + section {
