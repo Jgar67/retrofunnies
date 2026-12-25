@@ -168,6 +168,10 @@ h1 {
   width: 100%;
 }
 
+.answer-toggle[hidden] {
+  display: none;
+}
+
 .answer-toggle:hover,
 .hide-answer:hover {
   background: #e7d4ad;

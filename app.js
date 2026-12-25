@@ -6,6 +6,11 @@
   let lastTrigger = null;
 
   function openCard(button) {
+    const card = button.closest(".card");
+    const face = card && card.querySelector(".card-face");
+    if (!button.dataset.src || button.disabled || (face && face.classList.contains("is-revealed"))) {
+      return;
+    }
     lastTrigger = button;
     lightboxImage.src = button.dataset.src;
     lightboxImage.alt = button.dataset.alt;
@@ -26,6 +31,7 @@
 
   function setAnswerVisible(card, visible) {
     const face = card.querySelector(".card-face");
+    const photo = card.querySelector(".card-photo");
     const answer = card.querySelector(".card-answer");
     const name = card.querySelector(".answer-name");
     const toggle = card.querySelector(".answer-toggle");
@@ -34,11 +40,19 @@
       name.textContent = card.dataset.answer;
       answer.hidden = false;
       face.classList.add("is-revealed");
+      photo.disabled = true;
+      photo.setAttribute("aria-hidden", "true");
+      photo.tabIndex = -1;
+      toggle.hidden = true;
       toggle.setAttribute("aria-expanded", "true");
     } else {
       name.textContent = "";
       answer.hidden = true;
       face.classList.remove("is-revealed");
+      photo.disabled = false;
+      photo.removeAttribute("aria-hidden");
+      photo.removeAttribute("tabindex");
+      toggle.hidden = false;
       toggle.setAttribute("aria-expanded", "false");
     }
   }
