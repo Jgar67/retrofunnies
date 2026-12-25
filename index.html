@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retro Funnies</title>
+  <meta name="description" content="Five vintage Retro Funnies riddle cards. Open a card to see the whole scene.">
+  <meta property="og:title" content="Retro Funnies">
+  <meta property="og:image" content="/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <p class="kicker">A vintage riddle gallery</p>
+      <h1>Retro Funnies</h1>
+      <p class="deck">Five historical scenes. Each card already prints its caption and the question. Click a card to see the whole artwork larger.</p>
+    </header>
+
+    <main>
+      <ul class="gallery">
+        <li>
+          <button class="card" type="button" data-src="cards/01_music_streaming.png" data-alt="Retro Funnies card: a family gathered around a gramophone">
+            <img src="cards/01_music_streaming.png" alt="Retro Funnies card showing a family around a gramophone, with the printed caption and WHAT IS IT?" width="896" height="1200">
+          </button>
+        </li>
+        <li>
+          <button class="card" type="button" data-src="cards/02_drivethru.png" data-alt="Retro Funnies card: a cook at a stove while cars wait outside">
+            <img src="cards/02_drivethru.png" alt="Retro Funnies card showing a cook and cars at the window, with the printed caption and WHAT IS IT?" width="896" height="1200">
+          </button>
+        </li>
+        <li>
+          <button class="card" type="button" data-src="cards/03_gps.png" data-alt="Retro Funnies card: a man studying a road map at the kitchen table">
+            <img src="cards/03_gps.png" alt="Retro Funnies card showing a man with a road map, with the printed caption and WHAT IS IT?" width="896" height="1200">
+          </button>
+        </li>
+        <li>
+          <button class="card" type="button" data-src="cards/04_doorbell_cam.png" data-alt="Retro Funnies card: a man looking through a door at a visitor">
+            <img src="cards/04_doorbell_cam.png" alt="Retro Funnies card showing a man at a front door, with the printed caption and WHAT IS IT?" width="896" height="1200">
+          </button>
+        </li>
+        <li>
+          <button class="card" type="button" data-src="cards/05_tap_to_pay.png" data-alt="Retro Funnies card: two men counting coins at a diner table">
+            <img src="cards/05_tap_to_pay.png" alt="Retro Funnies card showing two men counting coins, with the printed caption and WHAT IS IT?" width="896" height="1200">
+          </button>
+        </li>
+      </ul>
+    </main>
+
+    <footer class="colophon">
+      <p>Retro Funnies</p>
+    </footer>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lightbox-bar">
+      <p class="lightbox-title">Retro Funnies</p>
+      <button class="close" type="button" id="close-card">Close</button>
+    </div>
+    <div class="lightbox-stage" id="lightbox-stage">
+      <img id="lightbox-image" alt="">
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
