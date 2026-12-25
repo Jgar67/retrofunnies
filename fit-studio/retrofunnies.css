@@ -165,6 +165,10 @@ input[type="range"] {
   background: var(--paper) !important;
 }
 
+button[data-rf-merch-hidden="1"] {
+  display: none !important;
+}
+
 body a[class*="bg-[#132d32]"],
 body button[class*="bg-[#132d32]"],
 body a[class*="bg-[#d5f36a]"],
