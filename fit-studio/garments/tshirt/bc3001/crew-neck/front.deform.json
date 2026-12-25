@@ -1,0 +1,18 @@
+{
+  "sleeveSplit": 0.2,
+  "hoodEnd": 0.12,
+  "ribStart": 0.86,
+  "gradeStart": 0.2,
+  "gradeFull": 0.36,
+  "lengthStart": 0.16,
+  "lengthFull": 0.32,
+  "widthShare": 1,
+  "logo": {
+    "x0": 0.4467,
+    "y0": 0.2216,
+    "x1": 0.5475,
+    "y1": 0.2626
+  },
+  "chestV": 0.5,
+  "lengthX": 0.66
+}

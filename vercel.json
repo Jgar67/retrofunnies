@@ -2,6 +2,7 @@
   "rewrites": [
     { "source": "/store", "destination": "/store.html" },
     { "source": "/shop", "destination": "/store.html" },
-    { "source": "/product", "destination": "/product.html" }
+    { "source": "/product", "destination": "/product.html" },
+    { "source": "/fit-studio", "destination": "/fit-studio/index.html" }
   ]
 }
