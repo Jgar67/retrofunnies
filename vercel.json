@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/daily-challenge",
+      "destination": "/daily-challenge.html"
+    },
+    {
       "source": "/store",
       "destination": "/store.html"
     },
