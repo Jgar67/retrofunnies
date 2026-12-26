@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /ads/admin/
+Disallow: /studio/
+Disallow: /account/
+Sitemap: https://retrofunnies.com/sitemap.xml

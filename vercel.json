@@ -1,8 +1,33 @@
 {
   "rewrites": [
-    { "source": "/store", "destination": "/store.html" },
-    { "source": "/shop", "destination": "/store.html" },
-    { "source": "/product", "destination": "/product.html" },
-    { "source": "/fit-studio", "destination": "/fit-studio/index.html" }
+    {
+      "source": "/store",
+      "destination": "/store.html"
+    },
+    {
+      "source": "/shop",
+      "destination": "/store.html"
+    },
+    {
+      "source": "/product",
+      "destination": "/product.html"
+    },
+    {
+      "source": "/fit-studio",
+      "destination": "/fit-studio/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.retrofunnies.com"
+        }
+      ],
+      "destination": "https://retrofunnies.com/:path*",
+      "permanent": true
+    }
   ]
 }
